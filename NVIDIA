@@ -1,0 +1,77 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "eb04145d-343b-4543-baf7-6ee01fd1c6c6",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Student Details\n",
+      "Name: Keerthana\n",
+      "Age: 19\n",
+      "Department: CSE\n",
+      "Percentage: 85.5\n",
+      "First Number: 10\n",
+      "Second Number: 20\n",
+      "Sum: 30\n"
+     ]
+    }
+   ],
+   "source": [
+    "# Python Variables and Data Types\n",
+    "\n",
+    "name = \"Keerthana\"\n",
+    "age = 19\n",
+    "department = \"CSE\"\n",
+    "percentage = 85.5\n",
+    "\n",
+    "print(\"Student Details\")\n",
+    "print(\"Name:\", name)\n",
+    "print(\"Age:\", age)\n",
+    "print(\"Department:\", department)\n",
+    "print(\"Percentage:\", percentage)\n",
+    "\n",
+    "# Input and Output\n",
+    "a = 10\n",
+    "b = 20\n",
+    "\n",
+    "print(\"First Number:\", a)\n",
+    "print(\"Second Number:\", b)\n",
+    "print(\"Sum:\", a + b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "8d11db6c-6b5c-4638-b5c4-c8d828e83ca0",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.15.3"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
